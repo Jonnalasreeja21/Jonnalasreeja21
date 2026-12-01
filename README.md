@@ -2,62 +2,60 @@
 
 # Hi, I'm Sreeja Jonnala 👋
 
-### Aspiring Python Full Stack Developer | React · Python · Flask · MySQL
+### Python Full Stack Developer | Python · Flask · React · MySQL
 
-Building practical web applications and strengthening backend development skills.
+I build practical applications while strengthening my skills in backend development, REST APIs, databases, and frontend engineering.
 
 [GitHub](https://github.com/Jonnalasreeja21) · [LinkedIn](https://www.linkedin.com/in/sreejajonnala/) · [Email](mailto:sreejajonnala7@gmail.com)
 
 </div>
 
-## About me
+## About
 
-I'm a 2026 Computer Science and Engineering graduate interested in Python full-stack development. I learn by building applications, working with relational databases, and practising frontend and backend development.
+I'm a 2026 B.Tech Computer Science and Engineering graduate focused on Python full-stack development.
 
-- Developing with **Python, Flask, React, JavaScript, and SQL**
-- Practising REST APIs, database design, and application workflows
-- Exploring **AI/ML fundamentals** as a learner
-- Interested in entry-level Python and Full Stack Developer opportunities
+- Building web applications with **Python, Flask, React, and MySQL**
+- Practising REST API development, SQL, database design, and debugging
+- Exploring AI/ML fundamentals as a learner
+- Interested in **entry-level Python Developer and Full Stack Developer** opportunities
 
-## Tech stack
+## Technical skills
 
 | Area | Technologies |
 |---|---|
-| Frontend | HTML, CSS, JavaScript, React, Vite |
-| Backend | Python, Flask |
-| Databases | MySQL, SQL, SQLite |
-| Data analysis | Pandas, NumPy, Matplotlib |
-| Tools | Git, GitHub, VS Code |
+| Languages | Python, JavaScript, SQL |
+| Frontend | HTML, CSS, React, Vite |
+| Backend | Flask, REST APIs |
+| Databases | MySQL, SQLite |
+| Data tools | Pandas, NumPy, Matplotlib |
+| Developer tools | Git, GitHub, VS Code |
 
-## Featured projects
+## Selected projects
 
 ### [SmartCart](https://github.com/Jonnalasreeja21/SmartCart)
-A Flask and MySQL e-commerce application with separate admin and customer workflows, product management, a session-based cart, address management, checkout, order history, and invoice pages. Payment and email flows require provider credentials.
+A Flask and MySQL e-commerce application with separate admin and customer workflows. The code includes product management, a session-based cart, address management, checkout, order history, and invoice pages. Payment and email features require external provider credentials.
 
-**Stack:** Python, Flask, MySQL, HTML, CSS, JavaScript
+**Technologies:** Python, Flask, MySQL, HTML, CSS, JavaScript
 
 ### [LIDS – CAN Bus Intrusion Detection System](https://github.com/Jonnalasreeja21/LIDS-CAN-Bus-Intrusion-Detection-System)
-A Flask-based learning project that simulates CAN bus traffic and displays monitoring and anomaly-detection results through a dashboard.
+A Flask-based learning project that simulates CAN bus traffic and presents monitoring and rule/anomaly-detection results in a dashboard. It is a simulation project, not a validated production vehicle-security system.
 
-**Stack:** Python, Flask, SQLite, HTML, CSS, JavaScript
+**Technologies:** Python, Flask, SQLite, HTML, CSS, JavaScript
 
 ### [CrimeLens – Crime Management SQL Project](https://github.com/Jonnalasreeja21/CrimeLens-SQL-Project)
-A MySQL database project for storing and analysing crime-related records, with relational tables and practice in joins, views, stored procedures, functions, triggers, transactions, and reports.
+A MySQL database project for organising crime-related records and practising relational database design, joins, subqueries, views, stored procedures, functions, triggers, transactions, and reporting queries.
 
-**Stack:** MySQL, SQL
+**Technologies:** MySQL, SQL
 
 ### [E-Commerce Sales Intelligence System](https://github.com/Jonnalasreeja21/E-Commerce-Sales-Intelligence-System)
-A menu-driven Python project for working with CSV sales records, analysing product and revenue information, and creating visualisations.
+A menu-driven Python project that processes CSV sales records and explores revenue, product performance, and trends with data visualisations.
 
-**Stack:** Python, Pandas, NumPy, Matplotlib, CSV
+**Technologies:** Python, Pandas, NumPy, Matplotlib, CSV
 
 ### [Inventory Management System](https://github.com/Jonnalasreeja21/Inventory-Management-System)
-A Python application for adding, viewing, searching, updating, deleting, and selling products.
+A Python application for adding, viewing, searching, updating, deleting, and selling product records.
 
-**Stack:** Python
-
-### [Career Guidance – Frontend Prototype](https://github.com/Jonnalasreeja21/career-guidance)
-A static multi-page student career-guidance prototype built with HTML, CSS, JavaScript, and Bootstrap. It does not include real authentication or a backend.
+**Technologies:** Python
 
 ## Learning repositories
 
@@ -72,4 +70,4 @@ A static multi-page student career-guidance prototype built with HTML, CSS, Java
 
 ---
 
-*Learning continuously, building projects, and growing as a developer.*
+*Learning by building, improving through practice, and growing as a software developer.*
