@@ -2,7 +2,7 @@
 
 # Hi, I'm Sreeja Jonnala 👋
 
-### Python Full Stack Developer | Python · Flask · React · MySQL
+### Aspiring Python Full Stack Developer | Python · Flask · React · MySQL
 
 I build practical applications while strengthening my skills in backend development, REST APIs, databases, and frontend engineering.
 
